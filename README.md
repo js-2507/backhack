@@ -139,3 +139,7 @@ In VS Code, use **Python: Select Interpreter** to choose `.venv` if you prefer t
 | `old versions/` | Earlier firmware versions; not the active upload target |
 
 Setup references: [PlatformIO for VS Code](https://docs.platformio.org/en/latest/integration/ide/vscode.html), [CP210x drivers](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers), [MediaPipe Python setup](https://developers.google.com/edge/mediapipe/solutions/setup_python), and [Web Bluetooth](https://developer.chrome.com/docs/capabilities/bluetooth).
+
+
+
+
