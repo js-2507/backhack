@@ -4,6 +4,8 @@ A wearable posture tracker built for **HackPSU Fall 2026**. BackHack combines an
 
 When both sensors are tracking, sound alerts require agreement. If only one is available, that system can alert independently. The current implementation uses threshold-based agreement, not a numerical confidence score.
 
+### <a href="https://devpost.com/software/backhack" target="blank">Devpost Page</a> | <a href="https://devpost.com/software/backhack" target="blank">YouTube Video Demo</a>
+
 ## What you need
 
 - ESP32 DOIT DevKit V1, MPU6050 module, compatible buzzer, jumper wires, and a **USB data cable**.

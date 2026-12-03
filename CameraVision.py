@@ -16,8 +16,8 @@ from mediapipe.tasks.python import vision
 
 # ---------- Settings ----------
 CAMERA_INDEX = 0
-ANGLE_THRESHOLD = 10
-ALERT_DELAY = 3
+ANGLE_THRESHOLD = 8
+ALERT_DELAY = 2
 ALERT_COOLDOWN = 10
 CALIBRATION_FRAMES = 30
 
